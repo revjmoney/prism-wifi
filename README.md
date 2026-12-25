@@ -87,6 +87,13 @@ keytool -genkeypair -keystore signing.jks -storepass "$(cat signing.pass)" \
 Independent CNC software, audio tools, games and hobby utilities by Rev. J. Money.<br>
 *Trust me. I watched the simulation.*
 
-[**jmscnc.com**](https://jmscnc.com)
+### Got a CNC with a rotary axis? Meet [RotatoCAM](https://rotatocam.com).
+
+4-axis rotary CAM and G-code generator for Windows and Linux, with a free Community Edition preview.
+
+**Like Prism? Keep the lab lights on:**<br>
+[Buy Me a Coffee](https://buymeacoffee.com/revjmoney) &nbsp;·&nbsp; [Patreon](https://patreon.com/jmscnc)
+
+[**jmscnc.com**](https://jmscnc.com) &nbsp;·&nbsp; [**rotatocam.com**](https://rotatocam.com)
 
 </div>
